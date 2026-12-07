@@ -3,7 +3,7 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="BB84.Extensions" Version="5.0.1118" />
+    <PackageVersion Include="BB84.Extensions" Version="6.0.1130" />
     <PackageVersion Include="BB84.Notifications" Version="5.0.1118" />
     <PackageVersion Include="FontAwesome5" Version="2.1.11" />
     <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.15" />
