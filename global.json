@@ -3,7 +3,7 @@
     "MSTest.Sdk": "4.5.3"
   },
   "sdk": {
-    "version": "10.0.404",
+    "version": "10.0.405",
     "rollForward": "latestFeature"
   },
   "test": {
